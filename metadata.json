@@ -1,0 +1,7 @@
+{
+  "name": "Овозли Харажатлар",
+  "description": "Овозли харажатларни киритиш ва ҳисобга олиш иловаси",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
